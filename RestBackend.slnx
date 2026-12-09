@@ -11,6 +11,10 @@
     <Project Path="src/IdentityService/IdentityService.Domain/IdentityService.Domain.csproj" />
     <Project Path="src/IdentityService/IdentityService.Infrastructure/IdentityService.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/MetaDataService/">
+    <Project Path="src/MetaDataService/MetaDataService.Api/MetaDataService.Api.csproj" />
+  </Folder>
   <Project Path="src/RestBackend.Api/RestBackend.Api.csproj" />
   <Project Path="src/RestYarpGateway/RestYarpGateway.csproj" />
   <Project Path="src/Shared.Common/Shared.Common.csproj" />
