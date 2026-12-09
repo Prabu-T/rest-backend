@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/BFFService/">
+    <Project Path="src/BFFService/BFFService.API/BFFService.API.csproj" />
+    <Project Path="src/BFFService/BFFService.Application/BFFService.Application.csproj" />
+    <Project Path="src/BFFService/BFFService.Domain/BFFService.Domain.csproj" />
+    <Project Path="src/BFFService/BFFService.Infrastructure/BFFService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/IdentityService/">
+    <Project Path="src/IdentityService/IdentityService.Api/IdentityService.Api.csproj" />
+    <Project Path="src/IdentityService/IdentityService.Application/IdentityService.Application.csproj" />
+    <Project Path="src/IdentityService/IdentityService.Domain/IdentityService.Domain.csproj" />
+    <Project Path="src/IdentityService/IdentityService.Infrastructure/IdentityService.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="src/RestBackend.Api/RestBackend.Api.csproj" />
+  <Project Path="src/RestYarpGateway/RestYarpGateway.csproj" />
+  <Project Path="src/Shared.Common/Shared.Common.csproj" />
+</Solution>
