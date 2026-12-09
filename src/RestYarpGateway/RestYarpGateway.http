@@ -1,0 +1,6 @@
+@RestYarpGateway_HostAddress = http://localhost:5239
+
+GET {{RestYarpGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

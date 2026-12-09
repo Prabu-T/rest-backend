@@ -1,0 +1,33 @@
+GET http://localhost:5293/games
+
+###
+
+GET http://localhost:5293/games/6
+
+###
+
+POST http://localhost:5293/games/
+Content-Type: application/json
+
+{
+    "name" : "",
+    "genre": "Platformer 2.0",
+    "price": "79.99",
+    "releaseDate": "2024-10-04"
+}
+
+###
+
+PUT http://localhost:5293/games/
+Content-Type: application/json
+
+{
+    "name": "fighter turbo",
+    "genre": "Fighting",
+    "price": 90.99,
+    "releaseDate": "1991-04-10"
+}
+
+###
+
+DELETE http://localhost:5293/games/2
